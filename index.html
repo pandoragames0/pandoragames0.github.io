@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Pandora Games</title>
+<meta name="claude:search" content="Pandora Games oyun stüdyosunun tanıtım sitesi. Marget's Stories korku oyunu ile Yonca Diyarı çiftlik oyununun adlarını, oyun içi görsellerini ve yazısız sessiz videolarını gösterir; Yonca Diyarı'nı oynama bağlantısı içerir, kurucuyu tanıtır, mail ve TikTok bağlantısı verir. Koyu mor, camgöbeği ve macenta renkli bir oyun stüdyosu portfolyosu.">
+<meta name="description" content="Pandora Games: Marget's Stories ve Yonca Diyarı. Kurucu ve geliştirici Diren Çağan Sever.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="pandora-logo.webp">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fredoka:wght@500;600;700&family=Saira:wght@400;500;600&family=Saira+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0722;--ink:#f3efff;--mut:#b9b0dc;--cy:#3fe0f5;--mg:#ff4fc0;--vi:#7a4be0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:400 17px/1.6 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}img,video{display:block;max-width:100%}
+h1,h2{font:800 clamp(38px,6vw,68px)/1 "Saira Condensed",Impact,sans-serif;text-wrap:balance}
+a{color:inherit}.in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font-weight:600;text-decoration:none;color:#0b0722;background:var(--cy);clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:background .2s}
+.btn:hover{background:#fff}.btn.b{background:var(--mg)}.btn.b:hover{background:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:#0b0722}
+.top .in{display:flex;align-items:center;gap:clamp(14px,3vw,32px);height:60px}
+.top a{text-decoration:none;font-weight:500;padding:10px 0}.top a:hover{color:var(--cy)}
+.top .m{margin-right:auto;display:flex;align-items:center;gap:10px;font:800 23px/1 "Saira Condensed",Impact,sans-serif}.top .m img{width:40px;height:40px;border-radius:50%}
+@media(max-width:560px){.top .m span{display:none}.top a{font-size:15px}}
+.hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding-bottom:clamp(44px,6vw,80px)}
+.hero .art{position:relative;width:max(100%,780px);left:50%;transform:translateX(-50%);-webkit-mask:linear-gradient(#000 74%,#0000);mask:linear-gradient(#000 74%,#0000)}
+.hero .art img{width:100%;height:clamp(420px,72vh,760px);object-fit:cover;object-position:50% 46%}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero .in{position:relative;z-index:2;margin-top:-34px}
+.hero p{max-width:56ch;margin:16px auto 26px;color:var(--mut);font-size:19px}
+@media(max-width:780px){.hero .art img{height:425px}}
+.acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+</style>
+<header class="top"><nav class="in" aria-label="Ana menü"><a class="m" href="#ust" aria-label="Pandora Games"><img src="pandora-logo.webp" alt="" width="40" height="40"><span>Pandora Games</span></a><a href="#marget">Marget</a><a href="#yonca">Yonca</a><a href="#kurucu">Kurucu</a><a href="#iletisim">İletişim</a></nav></header>
+<main>
+<section class="hero" id="ust">
+  <div class="art"><img src="pandora-kapak.webp" width="1408" height="768" alt="Pandora Games logosu: kristal bir kalkanın içinde mor ve mavi alevlerden bir yüz" fetchpriority="high"></div>
+  <canvas id="kivilcim" aria-hidden="true"></canvas>
+  <div class="in"><h1>Bu kutudan oyun çıkıyor</h1>
+  <p>Bir gece vardiyası ve kocaman bir çiftlik. Pandora Games'in oyunlarına aşağıda kendi görüntüleriyle bakabilirsin.</p>
+  <div class="acts"><a class="btn" href="#marget">Oyunları gör</a><a class="btn b" href="https://www.tiktok.com/@pandoragames0?_r=1&amp;_t=ZN-9CfSMGZaJDK" target="_blank" rel="noopener">TikTok'ta izle</a></div></div>
+</section>
+
+<style>
+.game{position:relative}
+.film{position:relative;overflow:hidden}
+.film video{width:100%;height:min(56.25vw,84vh);object-fit:cover}
+.film button{position:absolute;right:max(5vw,18px);bottom:18px;z-index:2;width:52px;height:52px;border-radius:50%;background:#000b;display:grid;place-items:center}
+.film button:hover{background:#000}.film svg{width:22px;height:22px;fill:#fff}.film .oy,.film.dur .du{display:none}.film.dur .oy{display:block}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px clamp(28px,6vw,90px);align-items:end;padding-block:clamp(30px,4.5vw,60px)}
+.head p{max-width:56ch}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.gal button{display:block;overflow:hidden;aspect-ratio:16/9;background:#000}
+.gal li:first-child{grid-column:span 2;grid-row:span 2}.gal li:first-child button{height:100%;width:100%;aspect-ratio:auto}
+.gal li:nth-child(2){grid-column:span 2}.gal li:nth-child(2) button{width:100%;aspect-ratio:2/1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gal button:hover img{transform:scale(1.04)}
+.spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding-block:clamp(28px,4vw,48px) clamp(48px,7vw,96px)}
+.spec b{display:block;font-size:clamp(34px,4.6vw,56px);line-height:1.05}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px);scroll-padding-inline:max(5vw,18px);scrollbar-width:none}.gal li{flex:0 0 84%;scroll-snap-align:start}.gal li button,.gal li:first-child button,.gal li:nth-child(2) button{width:100%;height:auto;aspect-ratio:16/9}.spec{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+#marget{background:#0a0706;color:#ece7da}
+#marget h2{font:400 clamp(66px,12vw,150px)/.82 "Bebas Neue",Impact,sans-serif;letter-spacing:.02em;color:#ffe3da;text-shadow:0 0 6px #ff5a3a,0 0 18px #ff2a12,0 0 48px #e01505}
+#marget h2 small{display:block;font-size:.4em;letter-spacing:.36em;margin-top:.24em;color:#ece7da;text-shadow:none}
+#marget .head p,#marget .spec{color:#bdb4a6}#marget .spec b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;color:#ff5a42}
+.gece{background:#7d130b;color:#ffeae4}
+.gece ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;padding-block:clamp(26px,3.6vw,44px)}
+.gece b{display:block;font:400 26px/1 "Bebas Neue",Impact,sans-serif;margin-bottom:6px}.gece span{line-height:1.4;display:block}
+@media(max-width:900px){.gece ol{grid-template-columns:minmax(0,1fr);gap:12px}.gece li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;align-items:baseline}}
+</style>
+<section class="game" id="marget">
+  <figure class="film"><video src="marget.mp4" poster="marget-kapak.webp" muted loop playsinline preload="metadata" aria-label="Marget's Stories oyun içi görüntüleri, sessiz ve yazısız"></video></figure>
+  <div class="in"><div class="head"><h2 lang="en">Marget's<small>Stories</small></h2>
+  <p>Birinci şahıs, 3D korku. Marget, teyzesi June'a ne olduğunu öğrenmek için ıssız bir benzinlikte beş gece çalışır. Müşterilere bakar, raf doldurur, ipucu toplar. Işıklar titremeye başlayınca iş değişir.</p></div>
+  <ul class="gal" data-ad="Marget's Stories"></ul></div>
+  <div class="gece" style="margin-top:clamp(36px,5vw,64px)"><ol class="in">
+    <li><b>1. gece</b><span>Biri izliyor.</span></li><li><b>2. gece</b><span>Ölüler öldüğünü bilmez.</span></li><li><b>3. gece</b><span>Sadece bakmadığında hareket ederler.</span></li><li><b>4. gece</b><span>Seni göremez. Ama duyar.</span></li><li><b>5. gece</b><span>Hiç bitmeyen vardiya.</span></li></ol></div>
+  <ul class="in spec"><li><b>3D</b>birinci şahıs bakış</li><li><b>5</b>gece, tek hikâye</li><li><b>2</b>dil: Türkçe ve İngilizce</li><li><b>Yatay</b>tam ekran oynanır</li></ul>
+</section>
+
+<style>
+#yonca{background:#fff3d4;color:#4a2c14}
+#yonca h2{font:700 clamp(50px,8vw,104px)/.92 Fredoka,system-ui,sans-serif;color:#3f7a1c}
+#yonca h2 small{display:block;font-size:.4em;color:#d94a2b;margin-top:.25em}
+#yonca .gal button{border-radius:22px}#yonca .spec b{font-family:Fredoka,system-ui,sans-serif;font-weight:700;color:#d94a2b}
+#yonca .film{border-bottom:14px solid #6fae36}
+#yonca .oyna{display:flex;width:fit-content;margin-top:22px;background:#d0402a;color:#fff;border-radius:16px;clip-path:none}#yonca .oyna:hover{background:#4a2c14}
+</style>
+<section class="game" id="yonca">
+  <figure class="film"><video src="yonca.mp4" poster="yonca-1.webp" muted loop playsinline preload="metadata" aria-label="Yonca Diyarı oyun içi görüntüleri, sessiz ve yazısız"></video></figure>
+  <div class="in"><div class="head"><h2>Yonca Diyarı<small>Paralel Evren</small></h2>
+  <p>Ekip biçtiğin, hayvan baktığın, büyüttükçe açılan bir çiftlik. Buğdayı ek, parmağını sürükleyip hasat et, fırında ekmeğe çevir, kamyonla teslim et. Sonra limanı, lunaparkı ve adaları aç.<a class="btn oyna" href="https://tp65scm42m-cmyk.github.io/yonca-diyari/" target="_blank" rel="noopener">Hemen oyna</a></p></div>
+  <ul class="gal" data-ad="Yonca Diyarı"></ul>
+  <ul class="spec"><li><b>2D</b>izometrik dünya</li><li><b>43</b>üretim binası</li><li><b>11</b>çiftlik hayvanı türü</li><li><b>32</b>açılacak bölge</li></ul></div>
+</section>
+
+<style>
+#kurucu{background:linear-gradient(#160c44,#24105f)}
+#kurucu .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,6vw,90px);align-items:center;padding-block:clamp(56px,8vw,110px)}
+#kurucu img{width:min(100%,430px);height:auto;border-radius:50%;margin:auto}
+#kurucu p{max-width:52ch;margin-top:18px;color:#d3caf3;font-size:19px}#kurucu .rol{color:var(--cy);margin:10px 0 0;font-weight:600}
+footer{background:var(--mg);color:#1c0424}
+footer .in{padding-block:clamp(48px,7vw,90px) 34px}
+footer .adr{display:block;width:fit-content;max-width:100%;margin:22px 0 24px;font:700 clamp(19px,5vw,58px)/1.1 "Saira Condensed",Impact,sans-serif;text-decoration-thickness:3px;text-underline-offset:.16em;overflow-wrap:anywhere}
+footer .acts{justify-content:flex-start}footer .btn{background:#1c0424;color:#fff}footer .btn:hover{background:#fff;color:#1c0424}footer :focus-visible{outline-color:#1c0424}
+footer .son{margin-top:clamp(40px,6vw,72px);font-weight:500}
+@media(max-width:700px){#kurucu .in{grid-template-columns:minmax(0,1fr)}#kurucu img{width:230px;margin:0}}
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#050310f5;color:#fff}
+dialog::backdrop{background:#050310}dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:14px}
+dialog img{width:100%;height:100%;object-fit:contain}dialog div{display:flex;justify-content:center;gap:12px;align-items:center}dialog div:first-child{justify-content:space-between}
+dialog button{min-width:52px;min-height:48px;padding:0 18px;background:#ffffff22;font-weight:600}dialog button:hover{background:#ffffff44}
+</style>
+<section id="kurucu"><div class="in"><img src="pandora-logo.webp" alt="Pandora Games yuvarlak logosu" width="640" height="640" loading="lazy"><div><h2>Diren Çağan Sever</h2><p class="rol">Kurucu ve geliştirici</p><p>Pandora Games'i kuran ve oyunlarını geliştiren kişi. Marget'in benzinliği de Yonca Diyarı'nın tarlaları da bu isimden çıktı.</p></div></div></section>
+</main>
+<footer id="iletisim"><div class="in"><h2>Bize ulaş</h2>
+<a class="adr" href="mailto:pandoragamess2026@gmail.com">pandoragamess2026@gmail.com</a>
+<div class="acts"><button class="btn" id="kopya" type="button">Mail adresini kopyala</button><a class="btn" href="https://www.tiktok.com/@pandoragames0?_r=1&amp;_t=ZN-9CfSMGZaJDK" target="_blank" rel="noopener">TikTok: @pandoragames0</a></div>
+<p class="son">© 2026 Pandora Games. Diren Çağan Sever.</p></div></footer>
+
+<dialog id="buyuk" aria-label="Büyük görsel"><div><span id="bAd"></span><button type="button" id="bKapat">Kapat</button></div><img id="bImg" alt=""><div><button type="button" id="bGeri">Önceki</button><button type="button" id="bIleri">Sonraki</button></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),az=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const G={marget:['Fener ışığında June','Dükkânda bir müşteri','Karanlıkta mankenler','Ormanın kenarındaki yaratık'],yonca:['Tarlalar, ahır ve atölyeler','Liman, köprü ve adalar','Tren istasyonu ve lunapark','Çiftliğe yukarıdan bakış']};
+let L=[],k=0;
+for(const id in G){const u=document.querySelector('#'+id+' .gal'),bas=L.length;G[id].forEach((a,i)=>L.push({s:`${id}-${i+1}.webp`,a:u.dataset.ad+': '+a}));
+ u.innerHTML=G[id].map((a,i)=>`<li><button type="button" data-k="${bas+i}" aria-label="Büyüt: ${a}"><img src="${id}-${i+1}.webp" alt="${a}" width="1600" height="900" loading="lazy"></button></li>`).join('')}
+const D=$('buyuk'),go=n=>{k=(n+L.length)%L.length;$('bImg').src=L[k].s;$('bImg').alt=$('bAd').textContent=L[k].a};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){go(+b.dataset.k);D.showModal()}});
+$('bKapat').onclick=()=>D.close();$('bGeri').onclick=()=>go(k-1);$('bIleri').onclick=()=>go(k+1);
+D.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(k-1);if(e.key==='ArrowRight')go(k+1)});
+
+// Videolar: ekrandayken oynar, düğmeyle durur
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!v.elle)v.play().catch(()=>{});else if(!e.isIntersecting)v.pause()}),{threshold:.25});
+document.querySelectorAll('.film').forEach(f=>{const v=f.querySelector('video'),b=document.createElement('button');b.type='button';b.innerHTML='<svg class="du" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="oy" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>';f.append(b);v.muted=true;v.elle=az;
+ const c=()=>{f.classList.toggle('dur',v.paused);b.setAttribute('aria-label',v.paused?'Videoyu oynat':'Videoyu durdur')};v.onplay=v.onpause=c;c();
+ b.onclick=()=>{if(v.paused){v.elle=false;v.play().catch(()=>{})}else{v.elle=true;v.pause()}};io.observe(v)});
+
+$('kopya').onclick=async()=>{const b=$('kopya');try{await navigator.clipboard.writeText('pandoragamess2026@gmail.com');b.textContent='Kopyalandı'}catch{b.textContent='Kopyalanamadı, adres yukarıda'}setTimeout(()=>b.textContent='Mail adresini kopyala',2200)};
+
+// Kutudan saçılan kristaller: fareden kaçar, dokununca patlar
+const c=$('kivilcim'),h=c.parentElement,g=c.getContext('2d'),R=['#3fe0f5','#ff4fc0','#8b5cf6','#bff6ff'];let W=0,H=0,P=[],mx=-999,my=-999,vis=true;
+const ro=new ResizeObserver(()=>{const d=Math.min(2,devicePixelRatio||1);W=h.clientWidth;H=h.clientHeight;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0);if(az)ciz(0)});
+const yeni=(x,y,s)=>({x,y,vx:(Math.random()-.5)*s,vy:-Math.random()*s*.6-.15,a:Math.random()*6,w:(Math.random()-.5)*.04,r:3+Math.random()*8,c:R[Math.random()*4|0],o:1});
+function ciz(m){g.clearRect(0,0,W,H);for(const p of P){if(m){const dx=p.x-mx,dy=p.y-my,q=dx*dx+dy*dy;if(q<14000){const f=.5/(Math.sqrt(q)+8);p.vx+=dx*f;p.vy+=dy*f}p.vx*=.985;p.vy=p.vy*.985-.006;p.x+=p.vx;p.y+=p.vy;p.a+=p.w;if(p.x<-20)p.x=W+20;if(p.x>W+20)p.x=-20;if(p.y<-20){p.y=H+10;p.x=Math.random()*W}if(p.y>H+20)p.y=-10}
+ g.save();g.translate(p.x,p.y);g.rotate(p.a);g.globalAlpha=.85;g.fillStyle=p.c;g.beginPath();g.moveTo(0,-p.r*1.5);g.lineTo(p.r*.6,0);g.lineTo(0,p.r);g.lineTo(-p.r*.5,0);g.fill();g.globalAlpha=.4;g.fillStyle='#fff';g.beginPath();g.moveTo(0,-p.r*1.5);g.lineTo(p.r*.6,0);g.lineTo(0,0);g.fill();g.restore()}}
+W=h.clientWidth;H=h.clientHeight;for(let i=0;i<(W<700?26:54);i++)P.push(yeni(Math.random()*W,Math.random()*H,.8));ro.observe(h);
+const yer=e=>{const r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+h.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')[mx,my]=yer(e)});h.addEventListener('pointerleave',()=>mx=my=-999);
+if(!az){h.addEventListener('pointerdown',e=>{const[x,y]=yer(e);for(let i=0;i<14;i++)P.push(yeni(x,y,9));if(P.length>150)P.splice(0,P.length-150)});
+ const vo=new IntersectionObserver(e=>{const o=vis;vis=e[0].isIntersecting;if(vis&&!o)requestAnimationFrame(don)});vo.observe(h);
+ const don=()=>{if(!vis)return;ciz(1);requestAnimationFrame(don)};requestAnimationFrame(don)}
+}
+</script>
+</body>
+</html>
